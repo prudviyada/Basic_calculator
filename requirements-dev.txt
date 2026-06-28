@@ -1,0 +1,5 @@
+# Development dependencies.
+# The calculator itself uses only the Python standard library, so there is
+# no runtime requirements file. Install these to run the test suite:
+#   pip install -r requirements-dev.txt
+pytest>=7.0
